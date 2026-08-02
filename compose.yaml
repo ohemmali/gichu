@@ -1,0 +1,13 @@
+services:
+  gichu:
+    container_name: gichu
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      TZ: America/New_York
+      PUID: 1000
+      PGID: 1000
+    ports:
+      - 9999:9999
