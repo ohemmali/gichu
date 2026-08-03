@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        var Gichu = {};
+        var SC = {layer1: {}, layer2: {}, layer3: {}};
+        var SM = {cards: [], cards_small: []};
+        var S$$ = { wish: null };
+        var S$ = S$$;
+        var SG = {};
+        function log() { console.log(arguments); }
+        function error() { console.error(arguments); }
+    </script>
+    <script src="gameengine.js"></script>
+    <script>
+        var SF = Gichu.Final;
+    </script>
+    <script src="utils.js"></script>
+    <script>
+        var SU = Gichu.Utils;
+        SU.Clone = function(x) { return JSON.parse(JSON.stringify(x)); };
+    </script>
+    <script src="cardlogic.js"></script>
+    <script src="unit_tests.js"></script>
+</head>
+<body>
+    <div id="results">Running tests...</div>
+</body>
+</html>

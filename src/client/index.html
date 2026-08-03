@@ -1,0 +1,89 @@
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <head>
+            <style>
+                body {margin: 0px;padding: 0px; background:#000;}
+                #container {
+                    //position:absolute;left:300px;top:100px;
+                    position:absolute;
+                    top:0px;
+                    left:0px;
+                    align: center;
+                    display: inline-block;
+                    width: 100%;
+                    height: 100%;
+                    border:0px;
+                    border-width:0px;border-style:solid;border-color:#000000;
+
+
+                    //margin-left:-640px;
+
+                }	
+                #importdiv {
+                    visibility:hidden;
+                    position:absolute;left:300px;top:100px;
+                    border-width:1px;border-style:solid;border-color:#000;
+                    width: 270px;
+                    height: 100px;
+                    font-size:10px;font-family:sans-serif;
+                }	 
+
+                #importarea {
+                    position:relative;left:10px;top:10px;
+                    font-size:10px;font-family:sans-serif;
+                    width: 140px;
+                    height: 80px;
+                }	
+                #exportdiv {
+                    visibility:hidden;
+                }
+                #optionsdiv {
+                    visibility:hidden;
+                }
+                #endgamediv {
+                    visibility:hidden;
+                }
+                #exportarea {
+                    position:relative;left:500px;top:275px;
+                    font-size:10px;font-family:sans-serif;
+                    width: 240px;
+                    height: 80px;
+                }
+                #summaryarea {
+                    position:relative;left:50px;top:50px;
+                    font-size:12px;font-family:serif;
+                    width: 1000px;
+                    height: 700px;
+                }
+            </style>
+        </head>
+<body>
+    <div id="container"></div>
+	 
+	 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/110/three.min.js"></script> <!-- "three js cdn" -->
+	 <script src="/socket.io/socket.io.js"></script>
+
+	 <script src="/zseedrandom.js"></script>
+	 <script src="/gameengine.js"></script>
+	 <script src="/gamedata.js"></script>
+	 <script src="/utils.js"></script>
+	 <script src="/optionsR.js"></script>
+	 <script src="/scoreR.js"></script>
+	 <script src="/handdetailsR.js"></script>
+	 <script src="/iconplayer.js"></script>
+	 <script src="/iconcard.js"></script>
+	 <script src="/cardlogic.js"></script>
+	 <script src="/ai.js"></script>
+	 <script src="/tableT.js"></script>
+	 <script src="/tableR3d.js"></script>
+	 <script src="/tableR.js"></script>
+	 <script src="/testpage.js"></script>
+	 <script src="/button.js"></script>
+	 
+   <script>
+
+       window['GichuStart']();
+
+   </script>
+	
+</body>
